@@ -1,6 +1,6 @@
-## Usage
+# Usage
 
-### Listing Ignore Templates
+## Listing Ignore Templates
 
 To get a list of available ignore templates:
 
@@ -9,7 +9,7 @@ To get a list of available ignore templates:
 lala list
 ```
 
-### Using Ignore Templates
+## Using Ignore Templates
 
 Lala can output both individual and combinations of ignore templates.  Lala outputs them as console messages which can be piped into another file for use.
 
